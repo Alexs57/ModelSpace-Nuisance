@@ -1,0 +1,28 @@
+{
+  "ttm_residual_auroc": [
+    0.5061905184659091,
+    0.4919992897727272,
+    0.4928142755681818,
+    0.4940189985795454,
+    0.4885857599431819,
+    0.5047381036931818
+  ],
+  "ttm_residual_mean": 0.4963911576704545,
+  "ttm_emb_auroc": [
+    0.3929802911931818,
+    0.7516033380681819,
+    0.5040491832386365,
+    0.5076908735795455,
+    0.7355335582386364,
+    0.3963432173295454
+  ],
+  "ttm_emb_mean": 0.5480334102746213,
+  "ttm_emb_sd": 0.14560822885168445,
+  "ttm_ms_per_window": 0.4424849853796118,
+  "exclusions": {
+    "MOMENT": "momentfm build fails on Python 3.13 (pkgutil.ImpImporter removed); not runnable",
+    "UniFault": "no public runnable weights at submission",
+    "TimeRadar": "no public runnable package at submission",
+    "ChronosAD": "no public runnable package at submission"
+  }
+}

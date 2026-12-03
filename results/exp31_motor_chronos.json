@@ -1,0 +1,38 @@
+{
+  "mean_auc": 0.7537690105564501,
+  "per_class": {
+    "bearing_ball_H": 0.4866460905349794,
+    "bearing_ball_L": 0.7838477366255144,
+    "bearing_inner_H": 0.8012962962962963,
+    "bearing_inner_L": 0.7332921810699587,
+    "bearing_outer_H": 0.6370781893004115,
+    "bearing_outer_H_and_inner_H": 0.8121810699588478,
+    "bearing_outer_L": 0.587201646090535,
+    "bend": 0.8553703703703704,
+    "broken_bar": 0.7785802469135802,
+    "broken_bar_and_bearing_inner_H": 0.8085802469135803,
+    "broken_bar_and_bearing_outer_H": 0.7291769547325103,
+    "dynamic_eccentricity": 0.7085185185185185,
+    "dynamic_eccentricity_and_bearing_inner_H": 0.9101234567901235,
+    "dynamic_eccentricity_and_bearing_outer_H": 0.6749999999999999,
+    "static_eccentricity_H": 0.8237448559670782,
+    "static_eccentricity_H_and_bearing_inner_H": 0.7990123456790124,
+    "static_eccentricity_H_and_bearing_outer_H": 0.8743621399176954,
+    "static_eccentricity_L": 0.8001851851851852,
+    "voltage_unbalance_L": 0.8026954732510289,
+    "winding_H": 0.7188271604938272,
+    "winding_H_and_bearing_inner_H": 0.6882921810699587,
+    "winding_H_and_bearing_outer_H": 0.7397942386831277,
+    "winding_L": 0.782880658436214
+  },
+  "reference": {
+    "ms_vib": 0.9998327071032385,
+    "amp_vib": 0.8832984433709071,
+    "dann_best": 0.999,
+    "plain_ae": 0.995
+  },
+  "checks": {
+    "P31_1": true,
+    "P31_2": false
+  }
+}

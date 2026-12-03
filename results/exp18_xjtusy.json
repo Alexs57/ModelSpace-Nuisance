@@ -1,0 +1,631 @@
+{
+  "lead": {
+    "fused109": {
+      "Bearing1_1": {
+        "thr": 115.0482177734375,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 123
+      },
+      "Bearing1_2": {
+        "thr": 112.54021453857422,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 161
+      },
+      "Bearing1_3": {
+        "thr": 111.91022491455078,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 158
+      },
+      "Bearing1_4": {
+        "thr": 115.17483520507812,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 122
+      },
+      "Bearing1_5": {
+        "thr": 111.82676696777344,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 52
+      },
+      "Bearing2_1": {
+        "thr": 119.34894561767578,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 491
+      },
+      "Bearing2_2": {
+        "thr": 115.14661407470703,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 161
+      },
+      "Bearing2_3": {
+        "thr": 123.22359466552734,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 533
+      },
+      "Bearing2_4": {
+        "thr": 115.69445037841797,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 42
+      },
+      "Bearing2_5": {
+        "thr": 147.36532592773438,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 339
+      },
+      "Bearing3_1": {
+        "thr": 115.38468170166016,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 2538
+      },
+      "Bearing3_2": {
+        "thr": 116.5950698852539,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 2496
+      },
+      "Bearing3_3": {
+        "thr": 111.32347869873047,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 371
+      },
+      "Bearing3_4": {
+        "thr": 120.74043273925781,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 1515
+      },
+      "Bearing3_5": {
+        "thr": 38.94599533081055,
+        "alarm": 11,
+        "lead": 104,
+        "false_alarm": true,
+        "n": 114
+      }
+    },
+    "chart45": {
+      "Bearing1_1": {
+        "thr": 28.861202239990234,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 123
+      },
+      "Bearing1_2": {
+        "thr": 29.422775268554688,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 161
+      },
+      "Bearing1_3": {
+        "thr": 28.05821418762207,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 158
+      },
+      "Bearing1_4": {
+        "thr": 29.826290130615234,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 122
+      },
+      "Bearing1_5": {
+        "thr": 30.634798049926758,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 52
+      },
+      "Bearing2_1": {
+        "thr": 29.355117797851562,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 491
+      },
+      "Bearing2_2": {
+        "thr": 28.034221649169922,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 161
+      },
+      "Bearing2_3": {
+        "thr": 28.711538314819336,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 533
+      },
+      "Bearing2_4": {
+        "thr": 28.885168075561523,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 42
+      },
+      "Bearing2_5": {
+        "thr": 33.4361457824707,
+        "alarm": 317,
+        "lead": 23,
+        "false_alarm": false,
+        "n": 339
+      },
+      "Bearing3_1": {
+        "thr": 28.46916389465332,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 2538
+      },
+      "Bearing3_2": {
+        "thr": 29.738407135009766,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 2496
+      },
+      "Bearing3_3": {
+        "thr": 28.49378776550293,
+        "alarm": 345,
+        "lead": 27,
+        "false_alarm": false,
+        "n": 371
+      },
+      "Bearing3_4": {
+        "thr": 29.241743087768555,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 1515
+      },
+      "Bearing3_5": {
+        "thr": 26.968332290649414,
+        "alarm": 13,
+        "lead": 102,
+        "false_alarm": true,
+        "n": 114
+      }
+    },
+    "q64geo": {
+      "Bearing1_1": {
+        "thr": 58.619110107421875,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 123
+      },
+      "Bearing1_2": {
+        "thr": 58.911983489990234,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 161
+      },
+      "Bearing1_3": {
+        "thr": 58.24601364135742,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 158
+      },
+      "Bearing1_4": {
+        "thr": 61.02934646606445,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 122
+      },
+      "Bearing1_5": {
+        "thr": 61.764347076416016,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 52
+      },
+      "Bearing2_1": {
+        "thr": 60.89394760131836,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 491
+      },
+      "Bearing2_2": {
+        "thr": 61.11039352416992,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 161
+      },
+      "Bearing2_3": {
+        "thr": 60.718955993652344,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 533
+      },
+      "Bearing2_4": {
+        "thr": 59.59206008911133,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 42
+      },
+      "Bearing2_5": {
+        "thr": 68.32422637939453,
+        "alarm": 309,
+        "lead": 31,
+        "false_alarm": false,
+        "n": 339
+      },
+      "Bearing3_1": {
+        "thr": 58.57021713256836,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 2538
+      },
+      "Bearing3_2": {
+        "thr": 59.74497604370117,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 2496
+      },
+      "Bearing3_3": {
+        "thr": 58.624595642089844,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 371
+      },
+      "Bearing3_4": {
+        "thr": 58.420326232910156,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 1515
+      },
+      "Bearing3_5": {
+        "thr": 10.406591415405273,
+        "alarm": 11,
+        "lead": 104,
+        "false_alarm": true,
+        "n": 114
+      }
+    },
+    "w1amp": {
+      "Bearing1_1": {
+        "thr": 1.9852876663208008,
+        "alarm": 120,
+        "lead": 4,
+        "false_alarm": false,
+        "n": 123
+      },
+      "Bearing1_2": {
+        "thr": 1.9852876663208008,
+        "alarm": 69,
+        "lead": 93,
+        "false_alarm": false,
+        "n": 161
+      },
+      "Bearing1_3": {
+        "thr": 1.9852876663208008,
+        "alarm": 150,
+        "lead": 9,
+        "false_alarm": false,
+        "n": 158
+      },
+      "Bearing1_4": {
+        "thr": 1.9852876663208008,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 122
+      },
+      "Bearing1_5": {
+        "thr": 1.953401803970337,
+        "alarm": 41,
+        "lead": 12,
+        "false_alarm": false,
+        "n": 52
+      },
+      "Bearing2_1": {
+        "thr": 1.9852876663208008,
+        "alarm": 487,
+        "lead": 5,
+        "false_alarm": false,
+        "n": 491
+      },
+      "Bearing2_2": {
+        "thr": 1.9852876663208008,
+        "alarm": 148,
+        "lead": 14,
+        "false_alarm": false,
+        "n": 161
+      },
+      "Bearing2_3": {
+        "thr": 1.9852876663208008,
+        "alarm": 425,
+        "lead": 109,
+        "false_alarm": false,
+        "n": 533
+      },
+      "Bearing2_4": {
+        "thr": 1.939738392829895,
+        "alarm": 34,
+        "lead": 9,
+        "false_alarm": false,
+        "n": 42
+      },
+      "Bearing2_5": {
+        "thr": 1.9852876663208008,
+        "alarm": 189,
+        "lead": 151,
+        "false_alarm": false,
+        "n": 339
+      },
+      "Bearing3_1": {
+        "thr": 1.955459713935852,
+        "alarm": 2527,
+        "lead": 12,
+        "false_alarm": false,
+        "n": 2538
+      },
+      "Bearing3_2": {
+        "thr": 2.0415589809417725,
+        "alarm": 2483,
+        "lead": 14,
+        "false_alarm": false,
+        "n": 2496
+      },
+      "Bearing3_3": {
+        "thr": 1.975327491760254,
+        "alarm": 352,
+        "lead": 20,
+        "false_alarm": false,
+        "n": 371
+      },
+      "Bearing3_4": {
+        "thr": 1.9688215255737305,
+        "alarm": 1470,
+        "lead": 46,
+        "false_alarm": false,
+        "n": 1515
+      },
+      "Bearing3_5": {
+        "thr": 0.516546368598938,
+        "alarm": 11,
+        "lead": 104,
+        "false_alarm": true,
+        "n": 114
+      }
+    },
+    "kurt": {
+      "Bearing1_1": {
+        "thr": 27.64584732055664,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 123
+      },
+      "Bearing1_2": {
+        "thr": 52.26841354370117,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 161
+      },
+      "Bearing1_3": {
+        "thr": 4.780759811401367,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 158
+      },
+      "Bearing1_4": {
+        "thr": 4.780759811401367,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 122
+      },
+      "Bearing1_5": {
+        "thr": 4.777390003204346,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 52
+      },
+      "Bearing2_1": {
+        "thr": 5.075135707855225,
+        "alarm": 455,
+        "lead": 37,
+        "false_alarm": false,
+        "n": 491
+      },
+      "Bearing2_2": {
+        "thr": 5.075135707855225,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 161
+      },
+      "Bearing2_3": {
+        "thr": 5.075135707855225,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 533
+      },
+      "Bearing2_4": {
+        "thr": 30.74340057373047,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 42
+      },
+      "Bearing2_5": {
+        "thr": 35.43148422241211,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 339
+      },
+      "Bearing3_1": {
+        "thr": 5.075135707855225,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 2538
+      },
+      "Bearing3_2": {
+        "thr": 8.989885330200195,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 2496
+      },
+      "Bearing3_3": {
+        "thr": 5.075135707855225,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 371
+      },
+      "Bearing3_4": {
+        "thr": 5.792166233062744,
+        "alarm": 1444,
+        "lead": 72,
+        "false_alarm": false,
+        "n": 1515
+      },
+      "Bearing3_5": {
+        "thr": 5.075135707855225,
+        "alarm": null,
+        "lead": 0,
+        "false_alarm": false,
+        "n": 114
+      }
+    }
+  },
+  "typing": {
+    "Bearing1_1": {
+      "margin": -1.937579467323464,
+      "pred": "OR",
+      "truth": "OR",
+      "correct": true
+    },
+    "Bearing1_2": {
+      "margin": -1.2544065656110068,
+      "pred": "OR",
+      "truth": "OR",
+      "correct": true
+    },
+    "Bearing1_3": {
+      "margin": -1.2249228735585564,
+      "pred": "OR",
+      "truth": "OR",
+      "correct": true
+    },
+    "Bearing1_4": {
+      "margin": -0.011021099142552,
+      "pred": "OR",
+      "truth": "CAGE",
+      "correct": null
+    },
+    "Bearing1_5": {
+      "margin": -0.874705012983587,
+      "pred": "OR",
+      "truth": "IR+OR",
+      "correct": null
+    },
+    "Bearing2_1": {
+      "margin": 0.4306088119718496,
+      "pred": "IR",
+      "truth": "IR",
+      "correct": true
+    },
+    "Bearing2_2": {
+      "margin": -1.8202611503068875,
+      "pred": "OR",
+      "truth": "OR",
+      "correct": true
+    },
+    "Bearing2_3": {
+      "margin": -1.3262887193255255,
+      "pred": "OR",
+      "truth": "CAGE",
+      "correct": null
+    },
+    "Bearing2_4": {
+      "margin": -0.9202830041787327,
+      "pred": "OR",
+      "truth": "OR",
+      "correct": true
+    },
+    "Bearing2_5": {
+      "margin": -1.3210925444494104,
+      "pred": "OR",
+      "truth": "OR",
+      "correct": true
+    },
+    "Bearing3_1": {
+      "margin": -1.5400269979918628,
+      "pred": "OR",
+      "truth": "OR",
+      "correct": true
+    },
+    "Bearing3_2": {
+      "margin": -0.8793097198945636,
+      "pred": "OR",
+      "truth": "MIX",
+      "correct": null
+    },
+    "Bearing3_3": {
+      "margin": 0.956034604858521,
+      "pred": "IR",
+      "truth": "IR",
+      "correct": true
+    },
+    "Bearing3_4": {
+      "margin": 0.7855167420024911,
+      "pred": "IR",
+      "truth": "IR",
+      "correct": true
+    },
+    "Bearing3_5": {
+      "margin": -1.2661650812605338,
+      "pred": "OR",
+      "truth": "OR",
+      "correct": true
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "ms_vib/global": {
+    "broken_bar": 0.9993621399176954,
+    "winding_L": 0.9017078189300411,
+    "winding_H": 0.9393209876543209,
+    "bearing_outer_L": 0.974238683127572,
+    "bearing_inner_H": 0.9925102880658437
+  },
+  "ms_vib/quotient": {
+    "broken_bar": 1.0,
+    "winding_L": 1.0,
+    "winding_H": 1.0,
+    "bearing_outer_L": 1.0,
+    "bearing_inner_H": 1.0
+  },
+  "amp_vib/global": {
+    "broken_bar": 0.4517078189300412,
+    "winding_L": 0.23734567901234568,
+    "winding_H": 0.13325102880658438,
+    "bearing_outer_L": 0.32388888888888884,
+    "bearing_inner_H": 0.6666666666666666
+  },
+  "amp_vib/quotient": {
+    "broken_bar": 0.8080041152263374,
+    "winding_L": 0.5636213991769548,
+    "winding_H": 0.5128600823045267,
+    "bearing_outer_L": 0.7283950617283951,
+    "bearing_inner_H": 1.0
+  }
+}

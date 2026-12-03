@@ -1,0 +1,190 @@
+{
+  "n_eligible": 23,
+  "eligible": [
+    "bearing_ball_H",
+    "bearing_ball_L",
+    "bearing_inner_H",
+    "bearing_inner_L",
+    "bearing_outer_H",
+    "bearing_outer_H_and_inner_H",
+    "bearing_outer_L",
+    "bend",
+    "broken_bar",
+    "broken_bar_and_bearing_inner_H",
+    "broken_bar_and_bearing_outer_H",
+    "dynamic_eccentricity",
+    "dynamic_eccentricity_and_bearing_inner_H",
+    "dynamic_eccentricity_and_bearing_outer_H",
+    "static_eccentricity_H",
+    "static_eccentricity_H_and_bearing_inner_H",
+    "static_eccentricity_H_and_bearing_outer_H",
+    "static_eccentricity_L",
+    "voltage_unbalance_L",
+    "winding_H",
+    "winding_H_and_bearing_inner_H",
+    "winding_H_and_bearing_outer_H",
+    "winding_L"
+  ],
+  "per_fault": {
+    "bearing_ball_H": {
+      "ms_vib": 0.9961522633744856,
+      "amp_vib": 0.7307818930041151,
+      "ms_curr": 0.6148353909465021,
+      "amp_curr": 0.8744444444444445
+    },
+    "bearing_ball_L": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.9395267489711934,
+      "ms_curr": 0.6744650205761317,
+      "amp_curr": 0.8923045267489712
+    },
+    "bearing_inner_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.6517489711934156,
+      "amp_curr": 0.8323456790123457
+    },
+    "bearing_inner_L": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.7219135802469135,
+      "amp_curr": 0.8498765432098766
+    },
+    "bearing_outer_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.9993415637860082,
+      "ms_curr": 0.6982304526748971,
+      "amp_curr": 0.8793004115226338
+    },
+    "bearing_outer_H_and_inner_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.7091563786008229,
+      "amp_curr": 0.864238683127572
+    },
+    "bearing_outer_L": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.7283950617283951,
+      "ms_curr": 0.7396296296296296,
+      "amp_curr": 0.9091975308641974
+    },
+    "bend": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.7076131687242798,
+      "ms_curr": 0.7987037037037038,
+      "amp_curr": 0.8454938271604938
+    },
+    "broken_bar": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.8080041152263374,
+      "ms_curr": 0.7218518518518519,
+      "amp_curr": 0.840432098765432
+    },
+    "broken_bar_and_bearing_inner_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.7696707818930041,
+      "amp_curr": 0.9662551440329219
+    },
+    "broken_bar_and_bearing_outer_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.7003703703703704,
+      "amp_curr": 0.8383333333333334
+    },
+    "dynamic_eccentricity": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.8893621399176954,
+      "ms_curr": 0.6970576131687243,
+      "amp_curr": 0.7207407407407406
+    },
+    "dynamic_eccentricity_and_bearing_inner_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.8120781893004115,
+      "amp_curr": 0.94440329218107
+    },
+    "dynamic_eccentricity_and_bearing_outer_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.7386008230452675,
+      "amp_curr": 0.9479423868312757
+    },
+    "static_eccentricity_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.8338683127572016,
+      "ms_curr": 0.871954732510288,
+      "amp_curr": 0.9960493827160494
+    },
+    "static_eccentricity_H_and_bearing_inner_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.8135185185185185,
+      "amp_curr": 0.9968106995884773
+    },
+    "static_eccentricity_H_and_bearing_outer_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.7993004115226338,
+      "amp_curr": 0.9972633744855967
+    },
+    "static_eccentricity_L": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.9532510288065845,
+      "ms_curr": 0.8438271604938272,
+      "amp_curr": 0.9876748971193416
+    },
+    "voltage_unbalance_L": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.9663991769547325,
+      "ms_curr": 1.0,
+      "amp_curr": 1.0
+    },
+    "winding_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.5128600823045267,
+      "ms_curr": 0.7047736625514404,
+      "amp_curr": 0.9044238683127572
+    },
+    "winding_H_and_bearing_inner_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.8768106995884773,
+      "ms_curr": 0.7639506172839505,
+      "amp_curr": 0.8880041152263374
+    },
+    "winding_H_and_bearing_outer_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.806028806584362,
+      "ms_curr": 0.8679629629629629,
+      "amp_curr": 0.9283744855967079
+    },
+    "winding_L": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.5636213991769548,
+      "ms_curr": 0.7081069958847737,
+      "amp_curr": 0.9238271604938273
+    }
+  },
+  "family_vib_advantage": {
+    "electromagnetic": 0.22062757201646088,
+    "bearing": 0.09968449931412897,
+    "compound": 0.03524005486968451
+  },
+  "electromagnetic_current": {
+    "ms_curr": 0.7932844650205761,
+    "amp_curr": 0.9023302469135802,
+    "diff": -0.10904578189300407
+  },
+  "mean_ms_vib": 0.9998327071032385,
+  "mean_amp_vib": 0.8832984433709071,
+  "ms_vib_wins": 14,
+  "n_classes": 23,
+  "classes_below_0p99": [],
+  "checks": {
+    "P29_1": true,
+    "P29_2": false,
+    "P29_3": true,
+    "P29_4": true,
+    "P29_5": true
+  }
+}

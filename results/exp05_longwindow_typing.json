@@ -1,0 +1,94 @@
+{
+  "bearing": {
+    "KA04": {
+      "truth": 1,
+      "pred": 1,
+      "vote": 1,
+      "log_ratio": -1.9817373020194713,
+      "frac_files_ir": 0.0125,
+      "ok": true
+    },
+    "KA15": {
+      "truth": 1,
+      "pred": 1,
+      "vote": 2,
+      "log_ratio": -0.1160246520413085,
+      "frac_files_ir": 0.6625,
+      "ok": true
+    },
+    "KA16": {
+      "truth": 1,
+      "pred": 1,
+      "vote": 1,
+      "log_ratio": -1.6683969219926245,
+      "frac_files_ir": 0.0,
+      "ok": true
+    },
+    "KA22": {
+      "truth": 1,
+      "pred": 1,
+      "vote": 2,
+      "log_ratio": -0.2020080799614681,
+      "frac_files_ir": 0.625,
+      "ok": true
+    },
+    "KA30": {
+      "truth": 1,
+      "pred": 1,
+      "vote": 1,
+      "log_ratio": -0.16013003134924073,
+      "frac_files_ir": 0.3125,
+      "ok": true
+    },
+    "KI04": {
+      "truth": 2,
+      "pred": 2,
+      "vote": 2,
+      "log_ratio": 0.9636717838134673,
+      "frac_files_ir": 1.0,
+      "ok": true
+    },
+    "KI14": {
+      "truth": 2,
+      "pred": 2,
+      "vote": 2,
+      "log_ratio": 0.5618367907066201,
+      "frac_files_ir": 0.9625,
+      "ok": true
+    },
+    "KI16": {
+      "truth": 2,
+      "pred": 1,
+      "vote": 2,
+      "log_ratio": -0.046409992163544966,
+      "frac_files_ir": 0.5375,
+      "ok": false
+    },
+    "KI17": {
+      "truth": 2,
+      "pred": 2,
+      "vote": 2,
+      "log_ratio": 0.7366199101275923,
+      "frac_files_ir": 1.0,
+      "ok": true
+    },
+    "KI18": {
+      "truth": 2,
+      "pred": 2,
+      "vote": 2,
+      "log_ratio": 1.0718905041561553,
+      "frac_files_ir": 1.0,
+      "ok": true
+    },
+    "KI21": {
+      "truth": 2,
+      "pred": 2,
+      "vote": 2,
+      "log_ratio": 0.17283782629972358,
+      "frac_files_ir": 0.925,
+      "ok": true
+    }
+  },
+  "acc_meanspec": "10/11",
+  "acc_vote": "9/11"
+}

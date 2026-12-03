@@ -1,0 +1,42 @@
+{
+  "per_fault": {
+    "ms_curr": {
+      "broken_bar": 0.7218518518518519,
+      "winding_L": 0.7081069958847737,
+      "winding_H": 0.7047736625514404,
+      "bearing_outer_L": 0.7396296296296296,
+      "bearing_inner_H": 0.6517489711934156
+    },
+    "amp_curr": {
+      "broken_bar": 0.840432098765432,
+      "winding_L": 0.9238271604938273,
+      "winding_H": 0.9044238683127572,
+      "bearing_outer_L": 0.9091975308641974,
+      "bearing_inner_H": 0.8323456790123457
+    },
+    "ms_vib": {
+      "broken_bar": 1.0,
+      "winding_L": 1.0,
+      "winding_H": 1.0,
+      "bearing_outer_L": 1.0,
+      "bearing_inner_H": 1.0
+    },
+    "amp_vib": {
+      "broken_bar": 0.8080041152263374,
+      "winding_L": 0.5636213991769548,
+      "winding_H": 0.5128600823045267,
+      "bearing_outer_L": 0.7283950617283951,
+      "bearing_inner_H": 1.0
+    }
+  },
+  "electrical": {
+    "ms_curr": 0.7115775034293552,
+    "amp_curr": 0.8895610425240056,
+    "diff": -0.17798353909465037
+  },
+  "bearing": {
+    "ms_vib": 1.0,
+    "amp_vib": 0.8641975308641976,
+    "diff": 0.1358024691358024
+  }
+}

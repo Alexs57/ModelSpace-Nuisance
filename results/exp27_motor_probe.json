@@ -1,0 +1,71 @@
+{
+  "condition": "torque_20Nm_1000rpm",
+  "win": 12800,
+  "ar_p": 24,
+  "per_fault": {
+    "bearing_inner_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.594,
+      "amp_curr": 0.582
+    },
+    "bearing_outer_L": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.551,
+      "amp_curr": 0.455
+    },
+    "broken_bar_and_bearing_inner_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.87,
+      "amp_curr": 0.544
+    },
+    "broken_bar_and_bearing_outer_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.871,
+      "amp_curr": 0.516
+    },
+    "broken_bar": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 0.894,
+      "amp_curr": 0.671
+    },
+    "winding_H_and_bearing_inner_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 1.0,
+      "amp_curr": 1.0
+    },
+    "winding_H_and_bearing_outer_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 1.0,
+      "ms_curr": 1.0,
+      "amp_curr": 1.0
+    },
+    "winding_H": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.999,
+      "ms_curr": 1.0,
+      "amp_curr": 1.0
+    },
+    "winding_L": {
+      "ms_vib": 1.0,
+      "amp_vib": 0.938,
+      "ms_curr": 0.997,
+      "amp_curr": 0.998
+    }
+  },
+  "electrical": {
+    "ms_curr": 0.9636666666666667,
+    "amp_curr": 0.8896666666666667,
+    "diff": 0.074
+  },
+  "bearing": {
+    "ms_vib": 1.0,
+    "amp_vib": 1.0,
+    "diff": 0.0
+  }
+}

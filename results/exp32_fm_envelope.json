@@ -1,0 +1,23 @@
+{
+  "variants": {
+    "envelope_chronos_global": {
+      "mean": 0.6515368282433712,
+      "sd": 0.11936705076531279
+    },
+    "envelope_chronos_percond": {
+      "mean": 0.6905606356534091,
+      "sd": 0.13019605935810968
+    }
+  },
+  "best": 0.6905606356534091,
+  "raw_decimated_chronos": 0.94,
+  "lift_over_raw": -0.24943936434659086,
+  "band": [
+    2000.0,
+    12000.0
+  ],
+  "checks": {
+    "P32_1": true,
+    "P32_2": true
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "[ours] fused whiten(cxu)+nn": {
+    "mean": 0.9287911339962122,
+    "sd": 0.03260362041627085
+  },
+  "[abl] fused whiten(cond)+nn": {
+    "mean": 0.9690364583333334,
+    "sd": 0.030657252244711993
+  },
+  "[abl] fused no-whiten+nn": {
+    "mean": 0.9362189275568182,
+    "sd": 0.024157325091128203
+  },
+  "[abl] fused whiten(cxu)+global": {
+    "mean": 0.9275969164299243,
+    "sd": 0.0365085076610731
+  },
+  "[abl] carrier whiten(cxu)+nn": {
+    "mean": 0.9181640624999999,
+    "sd": 0.03900241603657841
+  },
+  "[abl] envelope whiten(cxu)+nn": {
+    "mean": 0.5833573035037879,
+    "sd": 0.13206969352178682
+  },
+  "[abl] sig-chart whiten(cxu)+nn": {
+    "mean": 0.8892689098011365,
+    "sd": 0.05814374308844328
+  },
+  "[base] naive modelspace (no whiten, global)": {
+    "mean": 0.9339299242424243,
+    "sd": 0.017931135260694574
+  },
+  "[base] stat-maha per-cond": {
+    "mean": 0.6655474668560607,
+    "sd": 0.16130100664716343
+  },
+  "[base] stat-maha global": {
+    "mean": 0.653020685369318,
+    "sd": 0.14592657352511246
+  },
+  "[base] sig-kNN per-cond": {
+    "mean": 0.8724545750473484,
+    "sd": 0.16495826571579267
+  },
+  "[base] sig-kNN global": {
+    "mean": 0.8841900449810606,
+    "sd": 0.17347493554673402
+  },
+  "[base] OC-SVM (sig)": {
+    "mean": 0.8293202533143939,
+    "sd": 0.07766291025293573
+  },
+  "[base] IsolationForest (sig)": {
+    "mean": 0.7801275449810606,
+    "sd": 0.2672245947256403
+  },
+  "[base] W1-amplitude per-cond": {
+    "mean": 0.9565349786931817,
+    "sd": 0.03249269131681595
+  },
+  "[base] W1-spectrum per-cond": {
+    "mean": 0.8789318477746212,
+    "sd": 0.057553947389726974
+  }
+}
